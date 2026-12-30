@@ -360,7 +360,7 @@ body.newyear-on .snow-canvas { opacity: 1; }
 .nav-dropdown-menu a strong { font-size: 0.88rem; color: var(--forest-deep); }
 .nav-dropdown-menu a small { font-size: 0.72rem; color: var(--text-muted); font-weight: 600; }
 
-@media (max-width: 1020px) {
+@media (max-width: 900px) {
   .nav-dropdown { width: 100%; text-align: center; }
   .nav-dropdown-menu {
     position: static; transform: none !important; opacity: 1; visibility: visible; pointer-events: auto;
@@ -1197,6 +1197,21 @@ body.is-loaded .hero-checklist .check-item:nth-child(4) .check-circle { animatio
   .navbar .btn-phone-sm { padding: 0.45rem 0.72rem !important; font-size: 0.8rem !important; }
   .navbar .btn-gold-sm,
   .navbar .ny-toggle-btn { padding: 0.45rem 0.82rem !important; font-size: 0.8rem !important; }
+}
+
+@media (max-width: 1140px) {
+  .navbar .nav-inner { gap: 0.6rem; }
+  .navbar .brand-text small { display: none; }
+  .navbar .nav-links { gap: 0.72rem !important; }
+  .navbar .nav-links a,
+  .navbar .nav-dropdown-trigger { font-size: 0.82rem !important; }
+  .navbar .ny-toggle-btn .ny-toggle-label { display: none; }
+  .navbar .ny-toggle-btn { padding: 0.42rem 0.6rem !important; }
+}
+
+@media (max-width: 1020px) {
+  .navbar .btn-phone-sm span { display: none; }
+  .navbar .btn-phone-sm { padding: 0.46rem 0.56rem !important; }
 }
 
 .branch-map,
