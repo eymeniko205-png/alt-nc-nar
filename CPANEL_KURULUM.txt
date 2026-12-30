@@ -1,0 +1,28 @@
+ALTINCINAR EGITIM KURUMLARI — cPanel (Node.js) Kurulum Rehberi
+================================================================
+
+1. cPanel -> "Dosya Yöneticisi" (File Manager) -> public_html veya yeni bir klasore
+   (orn: /home/kullanici/altincinar) bu .zip dosyasini yukleyip "Cikar" (Extract) yapin.
+
+2. cPanel -> "Setup Node.js App" -> "Create Application":
+   - Node.js Version : 18.x veya 20.x (LTS)
+   - Application mode: Production
+   - Application root: altincinar (dosyalari cikardiginiz klasor)
+   - Application URL : alanadiniz.com
+   - Startup file    : server.js
+
+3. Ortam Degiskenleri (Environment Variables) ekleyin:
+   - NODE_ENV        = production
+   - GEMINI_API_KEY  = (AI asistan icin API anahtariniz)
+   - GEMINI_MODEL    = gemini-3.5-flash-lite
+   - ADMIN_PASSWORD  = altincinar yerine kendi guclu sifreniz (varsayilan: altincinar ile degistirilebilir)
+
+4. "Run NPM Install" butonuna basin.
+
+5. SSH / Terminal uzerinden (veya cPanel Run JS Script):
+   npm run build
+
+6. "Restart" butonuna basin!
+   - Site            : https://alanadiniz.com
+   - Admin Paneli    : https://alanadiniz.com/adminpanelaltın
+   - Varsayilan Sifre: altıncınar20262027 (lib/adminAuth.js / ADMIN_PASSWORD)

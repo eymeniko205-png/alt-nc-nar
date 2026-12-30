@@ -1,0 +1,9 @@
+.env
+.env.local
+node_modules/
+.next/
+out/
+data/*.json
+*.log
+.DS_Store
+Thumbs.db

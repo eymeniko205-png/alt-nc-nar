@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /adminpanelaltin
+Disallow: /adminpanelalt%C4%B1n
+Disallow: /api/admin/
+Disallow: /api/
+Sitemap: /sitemap.xml
